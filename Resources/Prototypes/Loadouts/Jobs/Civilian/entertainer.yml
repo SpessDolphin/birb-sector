@@ -1,0 +1,137 @@
+- type: loadout
+  id: EntertainerTromboneImplanter
+  name: trombone implanter
+  description: Wah-wah-waaah...
+  price: 0
+  implants:
+  - SadTromboneImplanter
+
+- type: loadout
+  id: EntertainerHornImplanter
+  name: horn implanter
+  description: Honk!
+  price: 0
+  implants:
+  - BikeHornImplanter
+
+- type: loadout
+  id: EntertainerMimePowersImplanter
+  name: mime vow implanter
+  description: For the budding mime. Take your vow today.
+  price: 0
+  implants:
+  - MimePowersImplanter
+
+- type: loadout
+  id: EntertainerClownRecorder
+  name: clown recorder
+  description: Honk.
+  price: 100
+  inhand:
+    - ClownRecorder
+
+- type: loadout
+  id: EntertainerBikeHorn
+  name: bike horn
+  description: Honk!
+  price: 100
+  inhand:
+    - BikeHorn
+
+- type: loadout
+  id: EntertainerCrayonRainbow
+  name: crayon rainbow
+  description: For loud artistic expression.
+  price: 100
+  inhand:
+    - CrayonRainbow
+
+- type: loadout
+  id: EntertainerCrayonMime
+  name: crayon mime
+  description: For quiet artistic expression.
+  price: 100
+  inhand:
+    - CrayonMime
+
+- type: loadout
+  id: EntertainerRubberStampMime
+  name: stamp mime
+  description: To approve important Mime-related documentation.
+  price: 100
+  inhand:
+    - RubberStampMime
+
+- type: loadout
+  id: EntertainerRubberStampClown
+  name: stamp clown
+  description: To approve important Clown-related documentation.
+  price: 100
+  inhand:
+    - RubberStampClown
+
+- type: loadout
+  id: EntertainerClownPDA
+  name: clown pda
+  description: Oddly slippery.
+  price: 0
+  equipment:
+    id: ClownPDA
+
+- type: loadout
+  id: EntertainerMimePDA
+  name: mime pda
+  description: Ironically not on mute.
+  price: 0
+  equipment:
+      id: MimePDA
+
+- type: loadout
+  id: EntertainerMusicianPDA
+  name: musician pda
+  description: Does not have a built-in soundboard.
+  price: 0
+  equipment:
+      id: MusicianPDA
+
+- type: loadout
+  id: EntertainerSexyclownJumpsuit
+  price: 0
+  equipment:
+    jumpsuit: CoolCoyoteClothesSexyclown
+
+- type: loadout
+  id: EntertainerSexymimeJumpsuit
+  price: 0
+  equipment:
+    jumpsuit: CoolCoyoteClothesSexymime
+
+- type: loadout
+  id: EntertainerBlushingClownMask
+  price: 0
+  equipment:
+    mask:  ClothingMaskBlushingClown
+
+- type: loadout
+  id: EntertainerBlushingMimeMask
+  price: 0
+  equipment:
+    mask: ClothingMaskBlushingMime
+
+- type: loadout
+  id: EntertainerClownMask
+  price: 0
+  equipment:
+    mask: ClothingMaskClown
+
+- type: loadout
+  id: EntertainerJesterShoes
+  price: 0
+  equipment:
+    shoes: ClothingShoesJester
+
+- type: loadout
+  id: EntertainerClownShoes
+  price: 0
+  equipment:
+    shoes: ClothingShoesClown

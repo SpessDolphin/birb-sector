@@ -12,6 +12,10 @@
   supervisors: job-supervisors-service
   accessGroups: # Frontier
   - GeneralAccess # Frontier
+  special:
+  - !type:AddComponentSpecial
+    components:
+    - type: ProfessionalChef #Birb - Service Workers cheat at basketball. They deserve it.
   # access: # Frontier
   # - Service # Frontier
   # - Maintenance # Frontier
@@ -23,7 +27,6 @@
 - type: startingGear
   id: ServiceWorkerGear
   equipment:
-    shoes: ClothingShoesColorBlack
     id: ServiceWorkerPDA
     ears: ClothingHeadsetService
   #storage:

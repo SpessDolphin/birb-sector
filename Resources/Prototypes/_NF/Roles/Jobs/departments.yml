@@ -4,6 +4,7 @@
   description: department-NF-description
   color: "#334E6D"
   weight: 50 # accounted for in jobs
+  editorHidden: true # Birb
   roles:
   - StationRepresentative
   - DirectorOfCare
@@ -18,7 +19,7 @@
   name: department-Antag
   description: department-NFAntag-description
   color: "#DE3A3A"
-  weight: -20 # accounted for in jobs
+  weight: -200 # accounted for in jobs
   roles:
   - NFPirateCaptain
   - NFPirateFirstMate

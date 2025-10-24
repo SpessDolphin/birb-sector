@@ -1,0 +1,21 @@
+- type: job
+  id: Prey
+  name: job-name-prey
+  description: job-description-prey
+  playTimeTracker: JobPrey
+  startingGear: PreyGear
+  icon: "JobIconPassenger"
+#  supervisors: job-supervisors-everyone
+  accessGroups: # Frontier
+  - GeneralAccess # Frontier
+
+- type: startingGear
+  id: PreyGear
+  equipment:
+    id: PreyPDA
+    ears: ClothingHeadsetGrey
+    jumpsuit: ClothingUniformNudityPermit
+    neck: ClothingNeckBellCollar
+  #storage:
+    #back:
+    #- Stuff

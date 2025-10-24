@@ -27,11 +27,11 @@ loadout-group-captain-backpack = Captain backpack
 loadout-group-captain-outerclothing = Captain outer clothing
 loadout-group-captain-gear = Captain Gear
 
-loadout-group-hop-head = Head of Personnel head
-loadout-group-hop-jumpsuit = Head of Personnel jumpsuit
-loadout-group-hop-neck = Head of Personnel neck
-loadout-group-hop-backpack = Head of Personnel backpack
-loadout-group-hop-outerclothing = Head of Personnel outer clothing
+loadout-group-hop-head = Service Manager head
+loadout-group-hop-jumpsuit = Service Manager jumpsuit
+loadout-group-hop-neck = Service Manager neck
+loadout-group-hop-backpack = Service Manager backpack
+loadout-group-hop-outerclothing = Service Manager outer clothing
 loadout-group-command-gear = Command Gear
 
 # Civilian
@@ -41,6 +41,16 @@ loadout-group-passenger-gloves = Passenger gloves
 loadout-group-passenger-outerclothing = Passenger outer clothing
 loadout-group-passenger-shoes = Passenger shoes
 loadout-group-passenger-neck = Passenger neck
+
+loadout-group-serviceworker-head = Service Worker head
+loadout-group-serviceworker-jumpsuit = Service Worker jumpsuit
+loadout-group-serviceworker-backpack = Service Worker backpack
+loadout-group-serviceworker-mask = Service Worker mask
+loadout-group-serviceworker-gloves = Service Worker gloves
+loadout-group-serviceworker-outerclothing = Service Worker outer clothing
+loadout-group-serviceworker-shoes = Service Worker
+loadout-group-serviceworker-belt = Service Worker belt
+loadout-group-serviceworker-neck = Service Worker neck
 
 loadout-group-bartender-head = Bartender head
 loadout-group-bartender-jumpsuit = Bartender jumpsuit
@@ -72,6 +82,18 @@ loadout-group-botanist-head = Botanist head
 loadout-group-botanist-jumpsuit = Botanist jumpsuit
 loadout-group-botanist-backpack = Botanist backpack
 loadout-group-botanist-outerclothing = Botanist outer clothing
+
+loadout-group-entertainer-jumpsuit = Entertainer jumpsuit
+loadout-group-entertainer-head = Entertainer head
+loadout-group-entertainer-backpack = Entertainer backpack
+loadout-group-entertainer-mask = Entertainer mask
+loadout-group-entertainer-gloves = Entertainer gloves
+loadout-group-entertainer-outerclothing = Entertainer outer clothing
+loadout-group-entertainer-shoes = Entertainer shoes
+loadout-group-entertainer-neck = Entertainer neck
+loadout-group-entertainer-gear = Entertainer gear
+loadout-group-entertainer-injector = Entertainer implanter
+loadout-group-entertainer-pda = Entertainer PDA
 
 loadout-group-clown-head = Clown head
 loadout-group-clown-jumpsuit = Clown jumpsuit
@@ -105,6 +127,8 @@ loadout-group-cargo-technician-shoes = Cargo Technician shoes
 loadout-group-salvage-specialist-backpack = Salvage Specialist backpack
 loadout-group-salvage-specialist-outerclothing = Salvage Specialist outer clothing
 loadout-group-salvage-specialist-shoes = Salvage Specialist shoes
+
+loadout-group-cargo-gear = Cargo Department gear
 
 # Engineering
 loadout-group-chief-engineer-head = Chief Engineer head
@@ -185,6 +209,7 @@ loadout-group-medical-doctor-head = Medical Doctor head
 loadout-group-medical-doctor-jumpsuit = Medical Doctor jumpsuit
 loadout-group-medical-doctor-outerclothing = Medical Doctor outer clothing
 loadout-group-medical-doctor-backpack = Medical Doctor backpack
+loadout-group-medical-doctor-gear = Medical Doctor equipment
 loadout-group-medical-doctor-shoes = Medical Doctor shoes
 loadout-group-medical-doctor-id = Medical Doctor ID
 

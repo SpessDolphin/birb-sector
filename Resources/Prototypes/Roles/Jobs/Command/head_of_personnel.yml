@@ -61,7 +61,6 @@
   - !type:AddComponentSpecial
     components:
       - type: CommandStaff
-  setPreference: false # Frontier
 
 - type: startingGear
   id: HoPGear

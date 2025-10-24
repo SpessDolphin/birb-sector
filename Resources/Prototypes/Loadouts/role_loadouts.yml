@@ -5,12 +5,23 @@
   - CaptainHead
   - CaptainNeck
   - CaptainJumpsuit
+  - ContractorGloves
   - CaptainBackpack
   - CaptainOuterClothing
-  - Survival
-  - Trinkets
-  - GroupSpeciesBreathTool
+  - ContractorForcedOuterClothing
+  - ContractorShoes
+  - ContractorFace
+  - ContractorGlasses
   - CaptainGear
+  - ContractorBelt
+ # - ContractorEars
+  - ContractorBoxSurvival
+  - ContractorWallet
+  - ContractorCartridge
+  - ContractorImplanter
+  - ContractorBackpackItems
+  - ContractorHandItems
+  - NFSpeciesSpecific
 
 - type: roleLoadout # Move this to _HL later
   id: JobStationCaptain
@@ -38,17 +49,27 @@
 - type: roleLoadout
   id: JobHeadOfPersonnel
   groups:
-  - GroupTankHarness
   - HoPHead
   - HoPNeck
   - HoPJumpsuit
+  - ContractorGloves
   - HoPBackpack
   - HoPOuterClothing
-  - Glasses
-  - Survival
-  - Trinkets
-  - GroupSpeciesBreathTool
+  - ContractorForcedOuterClothing
+  - ContractorShoes
   - CommandGear
+  - ContractorFace
+  - ContractorGlasses
+  - ContractorBelt
+ # - ContractorEars
+  - ContractorBoxSurvival
+  - ContractorWallet
+  - ContractorCartridge
+  - ContractorImplanter
+  - ContractorBackpackItems
+  - ContractorHandItems
+  - NFSpeciesSpecific
+
 
 # Silicons
 - type: roleLoadout
@@ -94,13 +115,24 @@
 - type: roleLoadout
   id: JobServiceWorker
   groups:
-  - GroupTankHarness
-  - BartenderJumpsuit
-  - CommonBackpack
-  - Glasses
-  - Survival
-  - Trinkets
-  - GroupSpeciesBreathTool
+  - ServiceWorkerHead
+  - ContractorNeck
+  - ServiceWorkerJumpsuit
+  - ServiceWorkerGloves
+  - ServiceWorkerBackpack
+  - ServiceWorkerOuterClothing
+  - ContractorForcedOuterClothing
+  - ServiceWorkerShoes
+  - ContractorFace
+  - ContractorGlasses
+  - ServiceWorkerBelt
+  - ContractorBoxSurvival
+  - ContractorWallet
+  - ContractorCartridge
+  - ContractorImplanter
+  - ContractorBackpackItems
+  - ContractorHandItems
+  - NFSpeciesSpecific
 
 - type: roleLoadout
   id: JobChef
@@ -180,7 +212,6 @@
   - Glasses
   - Survival
   - Trinkets
-  - GroupSpeciesBreathTool
 
 - type: roleLoadout
   id: JobClown
@@ -212,6 +243,33 @@
   - Trinkets
 
 - type: roleLoadout
+  id: JobEntertainer
+  canCustomizeName: true
+  groups:
+  - EntertainerHead
+  - ContractorNeck
+  - EntertainerJumpsuit
+  - ContractorGloves
+  - EntertainerBackpack
+  - EntertainerOuterClothing
+  - ContractorForcedOuterClothing
+  - ContractorShoes
+  - EntertainerMask
+  - EntertainerGear
+  - EntertainerInjector
+  - EntertainerPDA
+  - Instruments
+  - ContractorGlasses
+  - ContractorBelt
+  - ContractorBoxSurvival
+  - ContractorWallet
+  - ContractorCartridge
+  - ContractorImplanter
+  - ContractorBackpackItems
+  - ContractorHandItems
+  - NFSpeciesSpecific
+
+- type: roleLoadout
   id: JobMusician
   groups:
   - GroupTankHarness
@@ -228,82 +286,148 @@
 - type: roleLoadout
   id: JobQuartermaster
   groups:
-  - GroupTankHarness
   - QuartermasterHead
   - QuartermasterNeck
   - QuartermasterJumpsuit
+  - ContractorGloves
   - CargoTechnicianBackpack
   - QuartermasterOuterClothing
+  - ContractorForcedOuterClothing
   - QuartermasterShoes
-  - Glasses
-  - Survival
-  - Trinkets
-  - GroupSpeciesBreathTool
+  - CargoGear
+  - ContractorFace
+  - ContractorGlasses
+  - ContractorBelt
+ # - ContractorEars
+  - ContractorBoxSurvival
+  - ContractorWallet
+  - ContractorCartridge
+  - ContractorImplanter
+  - ContractorBackpackItems
+  - ContractorHandItems
+  - NFSpeciesSpecific
 
 - type: roleLoadout
   id: JobCargoTechnician
   groups:
-  - GroupTankHarness
   - CargoTechnicianHead
+  - ContractorNeck
   - CargoTechnicianJumpsuit
+  - ContractorGloves
   - CargoTechnicianBackpack
   - CargoTechnicianOuterClothing
+  - ContractorForcedOuterClothing
   - CargoTechnicianShoes
-  - Glasses
-  - Survival
-  - Trinkets
-  - GroupSpeciesBreathTool
+  - CargoGear
+  - ContractorFace
+  - ContractorGlasses
+  - ContractorBelt
+ # - ContractorEars
+  - ContractorBoxSurvival
+  - ContractorWallet
+  - ContractorCartridge
+  - ContractorImplanter
+  - ContractorBackpackItems
+  - ContractorHandItems
+  - NFSpeciesSpecific
 
 - type: roleLoadout
   id: JobSalvageSpecialist
   groups:
-  - GroupTankHarness
+  - GroupSpeciesBreathTool
+  - CargoTechnicianHead
+  - ContractorNeck
+  - CargoTechnicianJumpsuit
+  - ContractorGloves
   - SalvageSpecialistBackpack
   - SalvageSpecialistOuterClothing
+  - ContractorForcedOuterClothing
   - SalvageSpecialistShoes
-  - Glasses
-  - Survival
-  - Trinkets
-  - GroupSpeciesBreathTool
+  - CargoGear
+  - ContractorFace
+  - ContractorGlasses
+  - ContractorBelt
+ # - ContractorEars
+  - ContractorBoxSurvival
+  - ContractorWallet
+  - ContractorCartridge
+  - ContractorImplanter
+  - ContractorBackpackItems
+  - ContractorHandItems
+  - NFSpeciesSpecific
+
 
 # Engineering
 - type: roleLoadout
   id: JobChiefEngineer
   groups:
-  - GroupTankHarness
-  - ChiefEngineerHead
-  - ChiefEngineerJumpsuit
-  - StationEngineerBackpack
-  - ChiefEngineerNeck
-  - ChiefEngineerOuterClothing
-  - ChiefEngineerShoes
-  - SurvivalExtended
-  - Trinkets
   - GroupSpeciesBreathTool
+  - ChiefEngineerHead
+  - ChiefEngineerNeck
+  - ChiefEngineerJumpsuit
+  - ContractorGloves
+  - StationEngineerBackpack
+  - ChiefEngineerOuterClothing
+  - ContractorForcedOuterClothing
+  - ChiefEngineerShoes
+  - ContractorFace
+  - ContractorGlasses
+  - ContractorBelt
+ # - ContractorEars
+  - ContractorBoxSurvival
+  - ContractorWallet
+  - ContractorCartridge
+  - ContractorImplanter
+  - ContractorBackpackItems
+  - ContractorHandItems
+  - NFSpeciesSpecific
 
 - type: roleLoadout
   id: JobTechnicalAssistant
   groups:
-  - GroupTankHarness
+  - ContractorHead
+  - ContractorNeck
   - TechnicalAssistantJumpsuit
+  - ContractorGloves
   - StationEngineerBackpack
-  - SurvivalExtended
-  - Trinkets
-  - GroupSpeciesBreathTool
+  - ContractorOuterClothing
+  - ContractorForcedOuterClothing
+  - ContractorShoes
+  - ContractorFace
+  - ContractorGlasses
+  - ContractorBelt
+ # - ContractorEars
+  - ContractorBoxSurvival
+  - ContractorWallet
+  - ContractorCartridge
+  - ContractorImplanter
+  - ContractorBackpackItems
+  - ContractorHandItems
+  - NFSpeciesSpecific
 
 - type: roleLoadout
   id: JobStationEngineer
   groups:
-  - GroupTankHarness
   - StationEngineerHead
+  - ContractorNeck
   - StationEngineerJumpsuit
+  - ContractorGloves
   - StationEngineerBackpack
   - StationEngineerOuterClothing
+  - ContractorForcedOuterClothing
   - StationEngineerShoes
   - StationEngineerID
-  - SurvivalExtended
-  - Trinkets
-  - GroupSpeciesBreathTool
+  - ContractorFace
+  - ContractorGlasses
+  - ContractorBelt
+ # - ContractorEars
+  - ContractorBoxSurvival
+  - ContractorWallet
+  - ContractorCartridge
+  - ContractorImplanter
+  - ContractorBackpackItems
+  - ContractorHandItems
+  - NFSpeciesSpecific
 
 - type: roleLoadout
   id: JobAtmosphericTechnician
@@ -321,46 +445,72 @@
 - type: roleLoadout
   id: JobResearchDirector
   groups:
-  - GroupTankHarness
   - ResearchDirectorHead
   - ResearchDirectorNeck
   - ResearchDirectorJumpsuit
+  - ScientistGloves
   - ScientistBackpack
   - ResearchDirectorOuterClothing
-  - ScientistGloves
+  - ContractorForcedOuterClothing
   - ResearchDirectorShoes
-  - Glasses
-  - Survival
-  - Trinkets
-  - GroupSpeciesBreathTool
+  - ContractorFace
+  - ContractorGlasses
+  - ContractorBelt
+ # - ContractorEars
+  - ContractorBoxSurvival
+  - ContractorWallet
+  - ContractorCartridge
+  - ContractorImplanter
+  - ContractorBackpackItems
+  - ContractorHandItems
+  - NFSpeciesSpecific
 
 - type: roleLoadout
   id: JobScientist
   groups:
-  - GroupTankHarness
   - ScientistHead
   - ScientistNeck
   - ScientistJumpsuit
+  - ScientistGloves
   - ScientistBackpack
   - ScientistOuterClothing
-  - ScientistGloves
+  - ContractorForcedOuterClothing
   - ScientistShoes
+  - ContractorFace
+  - ContractorGlasses
   - ScientistPDA
-  - Glasses
-  - Survival
-  - Trinkets
-  - GroupSpeciesBreathTool
+  - ContractorBelt
+ # - ContractorEars
+  - ContractorBoxSurvival
+  - ContractorWallet
+  - ContractorCartridge
+  - ContractorImplanter
+  - ContractorBackpackItems
+  - ContractorHandItems
+  - NFSpeciesSpecific
 
 - type: roleLoadout
   id: JobResearchAssistant
   groups:
-  - GroupTankHarness
+  - ContractorHead
+  - ContractorNeck
   - ResearchAssistantJumpsuit
+  - ContractorGloves
   - ScientistBackpack
-  - Glasses
-  - Survival
-  - Trinkets
-  - GroupSpeciesBreathTool
+  - ContractorOuterClothing
+  - ContractorForcedOuterClothing
+  - ContractorShoes
+  - ContractorFace
+  - ContractorGlasses
+  - ContractorBelt
+ # - ContractorEars
+  - ContractorBoxSurvival
+  - ContractorWallet
+  - ContractorCartridge
+  - ContractorImplanter
+  - ContractorBackpackItems
+  - ContractorHandItems
+  - NFSpeciesSpecific
 
 # Security
 - type: roleLoadout
@@ -434,47 +584,75 @@
 - type: roleLoadout
   id: JobChiefMedicalOfficer
   groups:
-  - GroupTankHarness
   - ChiefMedicalOfficerHead
-  - MedicalMask
+  - ChiefMedicalOfficerNeck
   - ChiefMedicalOfficerJumpsuit
   - MedicalGloves
   - MedicalBackpack
   - ChiefMedicalOfficerOuterClothing
-  - ChiefMedicalOfficerNeck
+  - ContractorForcedOuterClothing
   - ChiefMedicalOfficerShoes
+  - MedicalMask
   - MedicalEyewear
-  - SurvivalMedical
-  - Trinkets
-  - GroupSpeciesBreathToolMedical
+  - MedicalGear
+  - ContractorBelt
+ # - ContractorEars
+  - ContractorBoxSurvival
+  - ContractorWallet
+  - ContractorCartridge
+  - ContractorImplanter
+  - ContractorBackpackItems
+  - ContractorHandItems
+  - NFSpeciesSpecific
 
 - type: roleLoadout
   id: JobMedicalDoctor
   groups:
-  - GroupTankHarness
   - MedicalDoctorHead
-  - MedicalMask
+  - ContractorNeck
   - MedicalDoctorJumpsuit
   - MedicalGloves
   - MedicalBackpack
   - MedicalDoctorOuterClothing
+  - ContractorForcedOuterClothing
   - MedicalShoes
-  - MedicalDoctorPDA
+  - MedicalMask
   - MedicalEyewear
-  - SurvivalMedical
-  - Trinkets
-  - GroupSpeciesBreathToolMedical
+  - MedicalDoctorPDA
+  - MedicalGear
+  - ContractorBelt
+ # - ContractorEars
+  - ContractorBoxSurvival
+  - ContractorWallet
+  - ContractorCartridge
+  - ContractorImplanter
+  - ContractorBackpackItems
+  - ContractorHandItems
+  - NFSpeciesSpecific
 
 - type: roleLoadout
   id: JobMedicalIntern
   groups:
-  - GroupTankHarness
+  - ContractorHead
+  - ContractorNeck
   - MedicalInternJumpsuit
+  - ContractorGloves
   - MedicalBackpack
+  - ContractorOuterClothing
+  - ContractorForcedOuterClothing
+  - ContractorShoes
+  - ContractorFace
   - MedicalEyewear
-  - SurvivalMedical
-  - Trinkets
-  - GroupSpeciesBreathToolMedical
+  - MedicalGear
+  - ContractorBelt
+ # - ContractorEars
+  - ContractorBoxSurvival
+  - ContractorWallet
+  - ContractorCartridge
+  - ContractorImplanter
+  - ContractorBackpackItems
+  - ContractorHandItems
+  - NFSpeciesSpecific
 
 - type: roleLoadout
   id: JobChemist

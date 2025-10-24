@@ -458,6 +458,18 @@
   equipment:
     outerClothing: ClothingOuterWinterViro
 
+- type: loadout
+  id: ContractorClothingOuterExplorerCoat
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  hideEffects:
+  - !type:GroupLoadoutEffect
+    proto: NFCoatCapable
+  price: 800
+  equipment:
+    outerClothing: ClothingOuterExplorerCoat
+
 #T2
 - type: loadout
   id: ContractorClothingOuterWinterClown

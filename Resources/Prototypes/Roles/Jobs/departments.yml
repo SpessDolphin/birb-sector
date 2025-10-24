@@ -5,7 +5,10 @@
   color: "#A46106"
   weight: -90
   primary: false
-  editorHidden: true # Frontier
+  roles:
+  - Quartermaster # Frontier
+  - CargoTechnician
+  - SalvageSpecialist
 
 - type: department
   id: Civilian
@@ -14,27 +17,30 @@
   color: "#9FED58"
   weight: -10
   roles:
-  # - Bartender # Frontier
-  # - Botanist # Frontier
-  # - Boxer # Frontier
-  # - Chaplain # Frontier
-  # - Chef # Frontier
-  # - Clown # Frontier
-  # - HeadOfPersonnel # Frontier
-  # - Lawyer # Frontier
-  # - Librarian # Frontier
-  # - Mime # Frontier
-  # - Musician # Frontier
-  # - Passenger # Frontier
-  # - Reporter # Frontier
-  # - Visitor # Frontier
-  # - Zookeeper # Frontier
-  # - ServiceWorker # Frontier
-  - Contractor # Frontier
-  - FoodService # Coyote
-  - Mercenary # Frontier
-  - Pilot # Frontier
-  - Borg # Frontier
+  - HeadOfPersonnel # Birb
+  - ServiceWorker # Birb
+  - Entertainer #Birb
+#   - Botanist # Birb
+#   - Janitor
+#   - Clown # Birb
+#   - Bartender # Frontier
+#   - Boxer # Birb
+#   - Chaplain # Birb
+#   - Chef # Birb
+#   - Lawyer # Birb
+#   - Librarian # Birb
+#   - Mime # Birb
+#   - Musician # Birb
+#   - Passenger # Birb
+#   - Reporter # Birb
+#   - Visitor # Birb
+#   - Zookeeper # Birb
+#   - Contractor # Birb
+#   - FoodService # Birb
+#   - Mercenary # Birb
+#   - Pilot # Birb
+#   - Borg # Birb
+#   - Prey # Birb
 
 - type: department
   id: CentralCommand
@@ -61,13 +67,14 @@
   description: department-NFCommand-description # Frontier
   color: "#334E6D"
   roles:
-  # - Captain # Frontier
-  # - ChiefEngineer # Frontier
-  # - ChiefMedicalOfficer # Frontier
-  # - HeadOfPersonnel # Frontier
+  - Captain # Birb
+  - Sheriff # Frontier
+  - ChiefEngineer # Birb
+  - ChiefMedicalOfficer # Birb
+  - ResearchDirector # Birb
+  - Quartermaster # Birb
+  - HeadOfPersonnel # Birb
   # - HeadOfSecurity # Frontier
-  # - ResearchDirector # Frontier
-  # - Quartermaster # Frontier
   # - CentralCommandOfficial # Frontier
   # - CBURN # Frontier
   # - ERTLeader # Frontier
@@ -77,13 +84,11 @@
   # - ERTSecurity # Frontier
   # - ERTEngineer # Frontier
   # - DeathSquad # Frontier
-  - StationRepresentative # Frontier
-  - Sheriff # Frontier
-  - PlantManager # Frontier
-  - StationTrafficController # Frontier
+  # - StationRepresentative # Frontier
+  # - PlantManager # Frontier
+  # - StationTrafficController # Frontier
   primary: false
   weight: 100
-  editorHidden: true # Frontier
 
 - type: department
   id: Engineering
@@ -93,12 +98,12 @@
   weight: -94
   primary: false
   roles:
-  # - AtmosphericTechnician # Frontier
-  # - ChiefEngineer # Frontier
-  # - StationEngineer # Frontier
-  # - TechnicalAssistant # Frontier
-  - PlantManager # Frontier
-  - PlantTechnician # Frontier
+  - ChiefEngineer # Frontier
+  - StationEngineer # Frontier
+  - TechnicalAssistant # Frontier
+#  - AtmosphericTechnician # Frontier
+#  - PlantManager # Frontier
+#  - PlantTechnician # Frontier
 
 - type: department
   id: Medical
@@ -107,7 +112,10 @@
   color: "#52B4E9"
   weight: -93
   primary: false
-  editorHidden: true # Frontier
+  roles:
+  - ChiefMedicalOfficer # Frontier
+  - MedicalDoctor # Frontier
+  - MedicalIntern # Frontier
 
 - type: department
   id: Security
@@ -116,21 +124,21 @@
   color: "#5C7D4D" # Frontier: DE3A3A<5C7D4D
   weight: 1 # Frontier: 20<1 - accounted for in jobs
   roles:
-#  - Detective # Frontier
-#  - HeadOfSecurity # Frontier
-#  - SecurityCadet # Frontier
-#  - SecurityOfficer # Frontier
-#  - Warden # Frontier
-  - PrisonGuard ##nyano
-  - Brigmedic # Frontier
-#  - SecurityGuard # Frontier
-  - NFDetective # Frontier
+  - Sheriff # Frontier
   - Cadet # Frontier
   - Deputy # Frontier
-  - Bailiff # Frontier
-  - Sheriff # Frontier
-  - SeniorOfficer # Frontier
-  - PublicAffairsLiaison # Frontier
+  #  - Detective # Frontier
+  #  - HeadOfSecurity # Frontier
+  #  - SecurityCadet # Frontier
+  #  - SecurityOfficer # Frontier
+  #  - Warden # Frontier
+  #  - PrisonGuard ##nyano
+  #  - Brigmedic # Frontier
+  #  - SecurityGuard # Frontier
+  #  - NFDetective # Frontier
+  #  - Bailiff # Frontier
+  #  - SeniorOfficer # Frontier
+  #  - PublicAffairsLiaison # Frontier
 
 - type: department
   id: Science
@@ -139,7 +147,10 @@
   color: "#D381C9"
   weight: -92
   primary: false
-  editorHidden: true # Frontier
+  roles:
+  - ResearchDirector # Birb
+  - Scientist
+  - ResearchAssistant
 
 - type: department
   id: Silicon

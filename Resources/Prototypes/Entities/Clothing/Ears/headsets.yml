@@ -79,7 +79,7 @@
     containers:
       key_slots:
       - EncryptionKeyCargo
-#      - EncryptionKeyCommand # Frontier
+      - EncryptionKeyCommand # Birb
       - EncryptionKeyCommon
 
 - type: entity
@@ -139,7 +139,7 @@
     containers:
       key_slots:
       - EncryptionKeyEngineering
-#      - EncryptionKeyCommand # Frontier
+      - EncryptionKeyCommand # Birb
       - EncryptionKeyCommon
 
 - type: entity
@@ -168,7 +168,7 @@
     containers:
       key_slots:
       - EncryptionKeyMedical
-#      - EncryptionKeyCommand # Frontier
+      - EncryptionKeyCommand # Birb
       - EncryptionKeyCommon
 
 - type: entity
@@ -229,7 +229,7 @@
     containers:
       key_slots:
       - EncryptionKeyScience
-#      - EncryptionKeyCommand # Frontier
+      - EncryptionKeyCommand # Birb
       - EncryptionKeyCommon
 
 - type: entity

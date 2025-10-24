@@ -156,3 +156,9 @@
 
 - type: playTimeTracker
   id: JobBrigmedic
+
+- type: playTimeTracker
+  id: JobPrey
+
+- type: playTimeTracker
+  id: JobEntertainer

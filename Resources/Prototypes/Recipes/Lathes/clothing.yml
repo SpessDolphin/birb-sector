@@ -1215,3 +1215,15 @@
   id: ClothingNeckBellCollar
   parent: NFBaseJumpsuitRecipe
   result: ClothingNeckBellCollar
+
+# Floofstation - Nudity Permit
+- type: latheRecipe
+  id: ClothingUniformNudityPermit
+  parent: NFBaseJumpsuitRecipe
+  result: ClothingUniformNudityPermit
+
+# Floofstation - Explorer Coat
+- type: latheRecipe
+  id: ClothingOuterExplorerCoat
+  parent: NFBaseJumpsuitRecipe
+  result: ClothingOuterExplorerCoat

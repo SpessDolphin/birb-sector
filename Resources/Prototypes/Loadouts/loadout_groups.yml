@@ -113,6 +113,8 @@
   loadouts:
   - CaptainHead
   - CaptainCap
+  subgroups:
+  - ContractorHead
 
 - type: loadoutGroup
   id: CaptainJumpsuit
@@ -122,6 +124,9 @@
   - CaptainJumpskirt
   - CaptainFormalSuit
   - CaptainFormalSkirt
+  - ContractorClothingUniformJumpsuitMilitaryCaptain
+  subgroups:
+  - ContractorJumpsuit
 
 - type: loadoutGroup
   id: CaptainGear
@@ -144,6 +149,8 @@
   - CaptainCloak
   - CaptainCloakFormal
   - CaptainMantle
+  subgroups:
+  - ContractorNeck
 
 - type: loadoutGroup
   id: CaptainBackpack
@@ -152,6 +159,9 @@
   - CaptainBackpack
   - CaptainSatchel
   - CaptainDuffel
+  - ContractorClothingBackpackMessengerCaptain
+  subgroups:
+  - ContractorBackpack
 
 - type: loadoutGroup
   id: CaptainOuterClothing
@@ -159,6 +169,8 @@
   loadouts:
   - CaptainOuterClothing
   - CaptainWintercoat
+  subgroups:
+  - ContractorOuterClothing
 
 - type: loadoutGroup
   id: HoPHead
@@ -166,6 +178,8 @@
   minLimit: 0
   loadouts:
   - HoPHead
+  subgroups:
+  - ContractorHead
 
 - type: loadoutGroup
   id: HoPJumpsuit
@@ -173,6 +187,8 @@
   loadouts:
   - HoPJumpsuit
   - HoPJumpskirt
+  subgroups:
+  - ContractorJumpsuit
 
 - type: loadoutGroup
   id: HoPNeck
@@ -181,6 +197,8 @@
   loadouts:
   - HoPCloak
   - HoPMantle
+  subgroups:
+  - ContractorNeck
 
 - type: loadoutGroup
   id: HoPBackpack
@@ -190,6 +208,8 @@
   - CommonSatchel
   - CommonDuffel
   - HoPBackpackIan
+  subgroups:
+  - ContractorBackpack
 
 - type: loadoutGroup
   id: HoPOuterClothing
@@ -197,6 +217,8 @@
   minLimit: 0
   loadouts:
   - HoPWintercoat
+  subgroups:
+  - ContractorOuterClothing
 
 - type: loadoutGroup
   id: CommandGear
@@ -261,9 +283,113 @@
   - BlackShoes
   - WinterBoots
 
+# Service Worker
+- type: loadoutGroup
+  id: ServiceWorkerHead
+  name: loadout-group-serviceworker-head
+  minLimit: 0
+  loadouts:
+  - BartenderHead
+  - BartenderBowler
+  - ChefHead
+  - JanitorHead
+  - ServiceWorkerMaidEars
+  - BotanistHead
+  - BotanistBandana
+  subgroups:
+      - ContractorHead
+
+- type: loadoutGroup
+  id: ServiceWorkerMask
+  name: loadout-group-serviceworker-mask
+  minLimit: 0
+  loadouts:
+  - ChefMask
+  subgroups:
+      - ContractorFace
+
+- type: loadoutGroup
+  id: ServiceWorkerJumpsuit
+  name: loadout-group-serviceworker-jumpsuit
+  loadouts:
+  - BartenderJumpsuit
+  - BartenderJumpskirt
+  - BartenderJumpsuitPurple
+  - ChefJumpsuit
+  - ChefJumpskirt
+  - JanitorJumpsuit
+  - JanitorJumpskirt
+  - ServiceWorkerMaidJumpskirt
+  - BotanistJumpsuit
+  - BotanistJumpskirt
+  - BotanistOveralls
+  subgroups:
+    - ContractorJumpsuit
+
+- type: loadoutGroup
+  id: ServiceWorkerGloves
+  name: loadout-group-serviceworker-gloves
+  minLimit: 0
+  loadouts:
+  - JanitorRubberGloves
+  - OrangeGloves
+  - PurpleGloves
+  subgroups:
+    - ContractorGloves
+
+- type: loadoutGroup
+  id: ServiceWorkerBackpack
+  name: loadout-group-serviceworker-backpack
+  loadouts:
+  - BotanistBackpack
+  - BotanistSatchel
+  - BotanistDuffel
+  - ContractorClothingBackpackMessengerHydroponics
+  subgroups:
+    - ContractorBackpack
+
+- type: loadoutGroup
+  id: ServiceWorkerOuterClothing
+  name: loadout-group-serviceworker-outerclothing
+  minLimit: 0
+  loadouts:
+  - BartenderVest
+  - BartenderApron
+  - BartenderWintercoat
+  - ChefApron
+  - ChefJacket
+  - ChefWintercoat
+  - JanitorWintercoat
+  - BotanistApron
+  - BotanistWintercoat
+  subgroups:
+    - ContractorOuterClothing
+
+- type: loadoutGroup
+  id: ServiceWorkerShoes
+  name: loadout-group-serviceworker-shoes
+  loadouts:
+  - ServiceWorkerGaloshes
+  - BlackShoes
+  - BrownShoes
+  subgroups:
+      - ContractorShoes
+
+- type: loadoutGroup
+  id: ServiceWorkerBelt
+  name: loadout-group-serviceworker-belt
+  minLimit: 0
+  loadouts:
+  - ServiceWorkerJanitorBelt
+  - ServiceWorkerPlantBelt
+  - BartenderHeadChefBelt
+  subgroups:
+      - ContractorBelt
+
+ # Old Service Workers
 - type: loadoutGroup
   id: BartenderHead
-  name: loadout-group-bartender-head
+  name: loadout-group-entertainer-head
   minLimit: 0
   loadouts:
   - BartenderHead
@@ -271,7 +397,7 @@
 
 - type: loadoutGroup
   id: BartenderJumpsuit
-  name: loadout-group-bartender-jumpsuit
+  name: loadout-group-entertainer-jumpsuit
   loadouts:
   - BartenderJumpsuit
   - BartenderJumpskirt
@@ -623,6 +749,9 @@
   loadouts:
   - QuartermasterHead
   - QuartermasterBeret
+  subgroups:
+  - CargoTechnicianHead
+  - ContractorHead
 
 - type: loadoutGroup
   id: QuartermasterJumpsuit
@@ -633,6 +762,10 @@
   - QuartermasterTurtleneck
   - QuartermasterTurtleneckSkirt
   - QuartermasterFormalSuit
+  - ContractorClothingUniformJumpsuitMilitaryQM
+  subgroups:
+  - CargoTechnicianJumpsuit
+  - ContractorJumpsuit
 
 - type: loadoutGroup
   id: QuartermasterNeck
@@ -641,6 +774,8 @@
   loadouts:
   - QuartermasterCloak
   - QuartermasterMantle
+  subgroups:
+  - ContractorNeck
 
 - type: loadoutGroup
   id: QuartermasterOuterClothing
@@ -648,6 +783,9 @@
   minLimit: 0
   loadouts:
   - QuartermasterWintercoat
+  subgroups:
+  - CargoTechnicianOuterClothing
+  - ContractorOuterClothing
 
 - type: loadoutGroup
   id: QuartermasterShoes
@@ -655,6 +793,9 @@
   loadouts:
   - BrownShoes
   - CargoWinterBoots
+  subgroups:
+  - CargoTechnicianShoes
+  - ContractorShoes
 
 - type: loadoutGroup
   id: CargoTechnicianHead
@@ -662,6 +803,8 @@
   minLimit: 0
   loadouts:
   - CargoTechnicianHead
+  subgroups:
+  - ContractorHead
 
 - type: loadoutGroup
   id: CargoTechnicianJumpsuit
@@ -669,6 +812,10 @@
   loadouts:
   - CargoTechnicianJumpsuit
   - CargoTechnicianJumpskirt
+  - ContractorClothingUniformJumpsuitMilitaryCargo
+  - ContractorClothingUniformJumpsuitSalvageSpecialist
+  subgroups:
+  - ContractorJumpsuit
 
 - type: loadoutGroup
   id: CargoTechnicianBackpack
@@ -677,6 +824,9 @@
   - CargoTechnicianBackpack
   - CargoTechnicianSatchel
   - CargoTechnicianDuffel
+  - ContractorClothingBackpackMessengerCargo
+  subgroups:
+  - ContractorBackpack
 
 - type: loadoutGroup
   id: CargoTechnicianOuterClothing
@@ -684,6 +834,8 @@
   minLimit: 0
   loadouts:
   - CargoTechnicianWintercoat
+  subgroups:
+  - ContractorOuterClothing
 
 - type: loadoutGroup
   id: CargoTechnicianShoes
@@ -691,6 +843,8 @@
   loadouts:
   - BlackShoes
   - CargoWinterBoots
+  subgroups:
+  - ContractorShoes
 
 - type: loadoutGroup
   id: SalvageSpecialistBackpack
@@ -699,6 +853,9 @@
   - SalvageSpecialistBackpack
   - SalvageSpecialistSatchel
   - SalvageSpecialistDuffel
+  - ContractorClothingBackpackMessengerSalvage
+  subgroups:
+  - ContractorBackpack
 
 - type: loadoutGroup
   id: SalvageSpecialistOuterClothing
@@ -706,6 +863,8 @@
   minLimit: 0
   loadouts:
   - SalvageSpecialistWintercoat
+  subgroups:
+  - ContractorOuterClothing
 
 - type: loadoutGroup
   id: SalvageSpecialistShoes
@@ -713,6 +872,17 @@
   loadouts:
   - SalvageBoots
   - CargoWinterBoots
+  subgroups:
+  - ContractorShoes
+
+- type: loadoutGroup
+  id: CargoGear
+  name: loadout-group-cargo-gear
+  loadouts:
+  - ContractorOreBag
+  - ContractorClothingBeltSalvageWebbing
+  - ContractorClothingBeltSalvageWebbingFilledNF
+#  - ContractorEncryptionKeyCargo
 
 # Engineering
 - type: loadoutGroup
@@ -722,6 +892,9 @@
   loadouts:
   - ChiefEngineerHead
   - ChiefEngineerBeret
+  subgroups:
+  - StationEngineerHead
+  - ContractorHead
 
 - type: loadoutGroup
   id: ChiefEngineerJumpsuit
@@ -731,6 +904,9 @@
   - ChiefEngineerJumpskirt
   - ChiefEngineerTurtleneck
   - ChiefEngineerTurtleneckSkirt
+  subgroups:
+  - StationEngineerJumpsuit
+  - ContractorJumpsuit
 
 - type: loadoutGroup
   id: ChiefEngineerNeck
@@ -739,6 +915,8 @@
   loadouts:
   - ChiefEngineerCloak
   - ChiefEngineerMantle
+  subgroups:
+  - ContractorNeck
 
 - type: loadoutGroup
   id: ChiefEngineerOuterClothing
@@ -746,6 +924,9 @@
   minLimit: 0
   loadouts:
   - ChiefEngineerWintercoat
+  subgroups:
+  - StationEngineerOuterClothing
+  - ContractorOuterClothing
 
 - type: loadoutGroup
   id: ChiefEngineerShoes
@@ -753,6 +934,9 @@
   loadouts:
   - BrownShoes
   - EngineeringWinterBoots
+  subgroups:
+  - StationEngineerShoes
+  - ContractorShoes
 
 - type: loadoutGroup
   id: TechnicalAssistantJumpsuit
@@ -760,6 +944,8 @@
   loadouts:
   - YellowJumpsuit
   - YellowJumpskirt
+  subgroups:
+  - ContractorJumpsuit
 
 - type: loadoutGroup
   id: StationEngineerHead
@@ -770,6 +956,8 @@
   - StationEngineerHardhatOrange
   - StationEngineerHardhatRed
   - SeniorEngineerBeret
+  subgroups:
+  - ContractorHead
 
 - type: loadoutGroup
   id: StationEngineerJumpsuit
@@ -780,6 +968,11 @@
   - StationEngineerHazardsuit
   - SeniorEngineerJumpsuit
   - SeniorEngineerJumpskirt
+  - ContractorClothingUniformJumpsuitAtmosCasual
+  - ContractorClothingUniformJumpsuitMilitaryAtmospherics
+  - ContractorClothingUniformJumpsuitMilitaryEngineering
+  subgroups:
+  - ContractorJumpsuit
 
 - type: loadoutGroup
   id: StationEngineerBackpack
@@ -788,6 +981,9 @@
   - StationEngineerBackpack
   - StationEngineerSatchel
   - StationEngineerDuffel
+  - ContractorClothingBackpackMessengerEngineering
+  subgroups:
+  - ContractorBackpack
 
 - type: loadoutGroup
   id: StationEngineerOuterClothing
@@ -796,6 +992,8 @@
   loadouts:
   - StationEngineerOuterVest
   - StationEngineerWintercoat
+  subgroups:
+  - ContractorOuterClothing
 
 - type: loadoutGroup
   id: StationEngineerShoes
@@ -803,6 +1001,8 @@
   loadouts:
   - WorkBoots
   - EngineeringWinterBoots
+  subgroups:
+  - ContractorShoes
 
 - type: loadoutGroup
   id: StationEngineerID
@@ -818,6 +1018,8 @@
   - AtmosphericTechnicianJumpsuit
   - AtmosphericTechnicianJumpskirt
   - AtmosphericTechnicianJumpsuitCasual
+  subgroups:
+  - ContractorJumpsuit
 
 - type: loadoutGroup
   id: AtmosphericTechnicianOuterClothing
@@ -833,6 +1035,8 @@
   - AtmosphericTechnicianBackpack
   - AtmosphericTechnicianSatchel
   - AtmosphericTechnicianDuffel
+  subgroups:
+  - ContractorBackpack
 
 - type: loadoutGroup
   id: AtmosphericTechnicianShoes
@@ -858,6 +1062,9 @@
   minLimit: 0
   loadouts:
   - ResearchDirectorBeret
+  subgroups:
+  - ScientistHead
+  - ContractorHead
 
 - type: loadoutGroup
   id: ResearchDirectorNeck
@@ -866,6 +1073,9 @@
   loadouts:
   - ResearchDirectorMantle
   - ResearchDirectorCloak
+  subgroups:
+  - ScientistNeck
+  - ContractorNeck
 
 - type: loadoutGroup
   id: ResearchDirectorJumpsuit
@@ -873,6 +1083,10 @@
   loadouts:
   - ResearchDirectorJumpsuit
   - ResearchDirectorJumpskirt
+  - ContractorClothingUniformJumpsuitMilitaryResearchDirector
+  subgroups:
+  - ScientistJumpsuit
+  - ContractorJumpsuit
 
 - type: loadoutGroup
   id: ResearchDirectorOuterClothing
@@ -881,6 +1095,9 @@
   loadouts:
   - ResearchDirectorLabCoat
   - ResearchDirectorWintercoat
+  subgroups:
+  - ScientistOuterClothing
+  - ContractorOuterClothing
 
 - type: loadoutGroup
   id: ResearchDirectorShoes
@@ -888,6 +1105,9 @@
   loadouts:
   - BrownShoes
   - ScienceWinterBoots
+  subgroups:
+  - ScientistShoes
+  - ContractorShoes
 
 - type: loadoutGroup
   id: ScientistHead
@@ -897,6 +1117,8 @@
   - RoboticistCap
   - SkullBandana
   - ScientificBeret
+  subgroups:
+  - ContractorHead
 
 - type: loadoutGroup
   id: ScientistNeck
@@ -904,6 +1126,8 @@
   minLimit: 0
   loadouts:
   - ScientistTie
+  subgroups:
+  - ContractorNeck
 
 - type: loadoutGroup
   id: ScientistJumpsuit
@@ -915,6 +1139,10 @@
   - RoboticistJumpskirt
   - SeniorResearcherJumpsuit
   - SeniorResearcherJumpskirt
+  - ContractorClothingUniformJumpsuitScientistFormal
+  - ContractorClothingUniformJumpsuitMilitaryScientist
+  subgroups:
+  - ContractorJumpsuit
 
 - type: loadoutGroup
   id: ScientistBackpack
@@ -923,6 +1151,9 @@
   - ScientistBackpack
   - ScientistSatchel
   - ScientistDuffel
+  - ContractorClothingBackpackMessengerScience
+  subgroups:
+  - ContractorBackpack
 
 - type: loadoutGroup
   id: ScientistOuterClothing
@@ -935,6 +1166,8 @@
   - RoboticistLabCoat
   - RoboticistWintercoat
   - SeniorResearcherLabCoat
+  subgroups:
+  - ContractorOuterClothing
 
 - type: loadoutGroup
   id: ScientistShoes
@@ -943,6 +1176,8 @@
   - WhiteShoes
   - BlackShoes
   - ScienceWinterBoots
+  subgroups:
+  - ContractorShoes
 
 - type: loadoutGroup
   id: ScientistGloves
@@ -952,6 +1187,8 @@
   - LatexGloves
   - PurpleGloves
   - RobohandsGloves
+  subgroups:
+  - ContractorGloves
 
 - type: loadoutGroup
   id: ScientistPDA
@@ -966,6 +1203,8 @@
   loadouts:
   - WhiteJumpsuit
   - WhiteJumpskirt
+  subgroups:
+  - ContractorJumpsuit
 
 # Security
 - type: loadoutGroup
@@ -1147,6 +1386,9 @@
   loadouts:
   - ChiefMedicalOfficerBeret
   - CMOMedicalHeadMirror
+  subgroups:
+  - MedicalDoctorHead
+  - ContractorHead
 
 - type: loadoutGroup
   id: ChiefMedicalOfficerJumpsuit
@@ -1156,6 +1398,9 @@
   - ChiefMedicalOfficerJumpskirt
   - ChiefMedicalOfficerTurtleneckJumpsuit
   - ChiefMedicalOfficerTurtleneckJumpskirt
+  subgroups:
+  - MedicalDoctorJumpsuit
+  - ContractorJumpsuit
 
 - type: loadoutGroup
   id: ChiefMedicalOfficerOuterClothing
@@ -1164,6 +1409,9 @@
   loadouts:
   - ChiefMedicalOfficerLabCoat
   - ChiefMedicalOfficerWintercoat
+  subgroups:
+  - MedicalDoctorOuterClothing
+  - ContractorOuterClothing
 
 - type: loadoutGroup
   id: ChiefMedicalOfficerNeck
@@ -1172,6 +1420,8 @@
   loadouts:
   - ChiefMedicalOfficerCloak
   - ChiefMedicalOfficerMantle
+  subgroups:
+  - ContractorNeck
 
 - type: loadoutGroup
   id: ChiefMedicalOfficerShoes
@@ -1179,6 +1429,9 @@
   loadouts:
   - BrownShoes
   - MedicalWinterBoots
+  subgroups:
+  - MedicalShoes
+  - ContractorShoes
 
 - type: loadoutGroup
   id: MedicalDoctorHead
@@ -1192,6 +1445,8 @@
   - GreenSurgeryCap
   - PurpleSurgeryCap
   - NurseHat
+  subgroups:
+  - ContractorHead
 
 - type: loadoutGroup
   id: MedicalDoctorJumpsuit
@@ -1204,6 +1459,25 @@
   - MedicalBlueScrubs
   - MedicalGreenScrubs
   - MedicalPurpleScrubs
+  - ContractorClothingUniformJumpsuitParamedic
+  - ContractorClothingUniformJumpskirtParamedic
+  - ContractorClothingUniformJumpsuitVirology
+  - ContractorClothingUniformJumpskirtVirology
+  - ContractorClothingUniformJumpsuitChemistry
+  - ContractorClothingUniformJumpskirtChemistry
+  - ContractorClothingUniformJumpsuitGenetics
+  - ContractorClothingUniformJumpskirtGenetics
+  - ContractorClothingUniformJumpsuitPsychologist
+  - ContractorClothingUniformJumpskirtPsychologist
+  - ContractorClothingUniformJumpsuitSeniorPhysician
+  - ContractorClothingUniformJumpskirtSeniorPhysician
+  - ContractorClothingUniformJumpsuitMilitaryMedicalDoctor
+  - ContractorClothingUniformJumpsuitMilitaryParamedic
+  - ContractorClothingUniformJumpsuitMilitaryChemistry
+  - ContractorClothingUniformJumpsuitMilitaryVirology
+  - ContractorClothingUniformJumpsuitMilitaryGenetics
+  subgroups:
+  - ContractorJumpsuit
 
 - type: loadoutGroup
   id: MedicalDoctorOuterClothing
@@ -1213,6 +1487,12 @@
   - RegularLabCoat
   - MedicalDoctorWintercoat
   - SeniorPhysicianLabCoat
+  - ContractorClothingOuterHardsuitVoidParamed
+  - ContractorClothingOuterCoatLabGene
+  - ContractorClothingOuterCoatLabChem
+  - ContractorClothingOuterCoatLabViro
+  subgroups:
+  - ContractorOuterClothing
 
 - type: loadoutGroup
   id: MedicalBackpack
@@ -1221,6 +1501,29 @@
   - MedicalDoctorBackpack
   - MedicalDoctorSatchel
   - MedicalDoctorDuffel
+  - ContractorClothingBackpackMessengerMedical
+  - ContractorClothingBackpackChemistry
+  - ContractorClothingBackpackDuffelChemistry
+  - ContractorClothingBackpackSatchelChemistry
+  - ContractorClothingBackpackMessengerChemistry
+  - ContractorClothingBackpackGenetics
+  - ContractorClothingBackpackDuffelGenetics
+  - ContractorClothingBackpackSatchelGenetics
+  - ContractorClothingBackpackMessengerGenetics
+  - ContractorClothingBackpackVirology
+  - ContractorClothingBackpackDuffelVirology
+  - ContractorClothingBackpackSatchelVirology
+  - ContractorClothingBackpackMessengerVirology
+  subgroups:
+  - ContractorBackpack
+
+- type: loadoutGroup
+  id: MedicalGear
+  name: loadout-group-medical-doctor-gear
+  loadouts:
+  - ContractorClothingBeltMedical
+  - ContractorClothingBeltMedicalFilled
+  - ContractorChemBag
 
 - type: loadoutGroup
   id: MedicalShoes
@@ -1228,6 +1531,8 @@
   loadouts:
   - WhiteShoes
   - MedicalWinterBoots
+  subgroups:
+  - ContractorShoes
 
 - type: loadoutGroup
   id: MedicalDoctorPDA
@@ -1243,6 +1548,8 @@
   loadouts:
   - LatexGloves
   - NitrileGloves
+  subgroups:
+  - ContractorGloves
 
 - type: loadoutGroup
   id: MedicalMask
@@ -1250,6 +1557,8 @@
   minLimit: 0
   loadouts:
   - SterileMask
+  subgroups:
+  - ContractorFace
 
 - type: loadoutGroup
   id: MedicalInternJumpsuit
@@ -1257,6 +1566,8 @@
   loadouts:
   - WhiteJumpsuit
   - WhiteJumpskirt
+  subgroups:
+  - ContractorJumpsuit
 
 - type: loadoutGroup
   id: ChemistJumpsuit
@@ -1319,9 +1630,9 @@
   loadouts:
   - MedicalHud
   - MedicalEyePatchHud
-  - Glasses
-  - GlassesJamjar
-  - GlassesJensen
+  subgroups:
+  - ContractorGlasses
+
 
 - type: loadoutGroup
   id: SurvivalMedical
@@ -1332,6 +1643,124 @@
   - EmergencyNitrogenMedical
   - EmergencyOxygenMedical
   - LoadoutSpeciesVoxNitrogen
+
+# Entertainer
+- type: loadoutGroup
+  id: EntertainerJumpsuit
+  name: loadout-group-entertainer-jumpsuit
+  loadouts:
+  - MusicianJumpsuit
+  - MusicianJumpskirt
+  - MimeJumpsuit
+  - MimeJumpskirt
+  - EntertainerSexymimeJumpsuit
+  - ClownSuit
+  - ClownSkirt
+  - EntertainerSexyclownJumpsuit
+  - JesterSuit
+  - JesterAltSuit
+  subgroups:
+      - ContractorJumpsuit
+
+- type: loadoutGroup
+  id: EntertainerOuterClothing
+  name: loadout-group-entertainer-outerclothing
+  minLimit: 0
+  loadouts:
+    - MusicianWintercoat
+    - ClownWintercoat
+    - ClownRobes
+  subgroups:
+    - ContractorOuterClothing
+
+- type: loadoutGroup
+  id: EntertainerHead
+  name: loadout-group-entertainer-head
+  minLimit: 0
+  loadouts:
+  - MimeHead
+  - MimeFrenchBeret
+  - MimeCap
+  - JesterHat
+  - JesterAltHat
+  subgroups:
+    - ContractorHead
+
+- type: loadoutGroup
+  id: EntertainerMask
+  name: loadout-group-entertainer-mask
+  minLimit: 0
+  loadouts:
+  - MimeMask
+  - MimeMaskSad
+  - MimeMaskScared
+  - EntertainerBlushingMimeMask
+  - EntertainerClownMask
+  - EntertainerBlushingClownMask
+  subgroups:
+    - ContractorFace
+
+- type: loadoutGroup
+  id: EntertainerShoes
+  name: loadout-group-entertainer-shoes
+  loadouts:
+  - WhiteShoes
+  - EntertainerJesterShoes
+  - EntertainerClownShoes
+  subgroups:
+  - ContractorShoes
+
+- type: loadoutGroup
+  id: EntertainerBackpack
+  name: loadout-group-entertainer-backpack
+  loadouts:
+  - MimeBackpack
+  - MimeSatchel
+  - MimeDuffel
+  - ContractorClothingBackpackMessengerMime
+  - ClownBackpack
+  - ClownSatchel
+  - ClownDuffel
+  - ContractorClothingBackpackMessengerClown
+  subgroups:
+    - ContractorBackpack
+
+- type: loadoutGroup
+  id: EntertainerGear
+  minLimit: 0
+  maxLimit: 2
+  name: loadout-group-entertainer-gear
+  loadouts:
+#  - EmergencyNitrogenClown
+#  - EmergencyOxygenClown
+#  - EmergencyNitrogenMime
+#  - EmergencyOxygenMime
+  - EntertainerRubberStampClown
+  - EntertainerCrayonRainbow
+  - EntertainerClownRecorder
+  - EntertainerBikeHorn
+  - EntertainerCrayonMime
+  - EntertainerRubberStampMime
+  - MimeSuspendersRed
+  - MimeSuspendersBlack
+
+- type: loadoutGroup
+  id: EntertainerInjector
+  name: loadout-group-entertainer-injector
+  minLimit: 0
+  loadouts:
+  - EntertainerTromboneImplanter
+  - EntertainerHornImplanter
+  - EntertainerMimePowersImplanter
+
+- type: loadoutGroup
+  id: EntertainerPDA
+  name: loadout-group-entertainer-pda
+  maxLimit: 1
+  loadouts:
+  - EntertainerClownPDA
+  - EntertainerMimePDA
+  - EntertainerMusicianPDA
 
 # Wildcards
 - type: loadoutGroup

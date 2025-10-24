@@ -6,23 +6,6 @@
   - ContractorClothingUniformJumpskirtColorGrey
   - ContractorClothingUniformJumpsuitMilitaryContractor
   - ContractorClothingUniformJumpsuitMilitaryContractorTac
-  - ContractorClothingUniformJumpsuitAtmos
-  - ContractorClothingUniformJumpskirtAtmos
-  - ContractorClothingUniformJumpsuitBartender
-  - ContractorClothingUniformJumpskirtBartender
-  - ContractorClothingUniformJumpsuitCargo
-  - ContractorClothingUniformJumpskirtCargo
-  - ContractorClothingUniformJumpsuitSalvageSpecialist
-  - ContractorClothingUniformJumpsuitChef
-  - ContractorClothingUniformJumpskirtChef
-  - ContractorClothingUniformJumpsuitEngineering
-  - ContractorClothingUniformJumpskirtEngineering
-  - ContractorClothingUniformJumpsuitHydroponics
-  - ContractorClothingUniformJumpskirtHydroponics
-  - ContractorClothingUniformJumpsuitMedicalDoctor
-  - ContractorClothingUniformJumpskirtMedicalDoctor
-  - ContractorClothingUniformJumpsuitScientist
-  - ContractorClothingUniformJumpskirtScientist
   - ContractorClothingUniformJumpsuitColorWhite
   - ContractorClothingUniformJumpskirtColorWhite
   - ContractorClothingUniformJumpsuitColorBlack
@@ -63,8 +46,6 @@
   - ContractorClothingUniformJumpsuitCasualRed
   - ContractorClothingUniformJumpskirtCasualRed
   - ContractorClothingUniformJumpsuitBartenderPurple
-  - ContractorClothingUniformJumpsuitEngineeringHazard
-  - ContractorClothingUniformJumpsuitAtmosCasual
   - ContractorClothingUniformOveralls
   - ContractorClothingUniformJumpsuitChaplain
   - ContractorClothingUniformJumpskirtChaplain
@@ -80,19 +61,6 @@
   - ContractorUniformScrubsColorGreen
   - ContractorUniformScrubsColorBlue
   - ContractorUniformScrubsColorPurple
-  - ContractorClothingUniformJumpsuitParamedic
-  - ContractorClothingUniformJumpskirtParamedic
-  - ContractorClothingUniformJumpsuitVirology
-  - ContractorClothingUniformJumpskirtVirology
-  - ContractorClothingUniformJumpsuitChemistry
-  - ContractorClothingUniformJumpskirtChemistry
-  - ContractorClothingUniformJumpsuitGenetics
-  - ContractorClothingUniformJumpskirtGenetics
-  - ContractorClothingUniformJumpsuitPsychologist
-  - ContractorClothingUniformJumpskirtPsychologist
-  - ContractorClothingUniformJumpsuitScientistFormal
-  - ContractorClothingUniformJumpsuitRoboticist
-  - ContractorClothingUniformJumpskirtRoboticist
   - ContractorClothingUniformJumpsuitLawyerBlue
   - ContractorClothingUniformJumpskirtLawyerBlue
   - ContractorClothingUniformJumpsuitLawyerPurple
@@ -122,27 +90,10 @@
   - ContractorClothingUniformJumpsuitMonasticRobeDark
   - ContractorClothingUniformJumpsuitMonasticRobeLight
   - ContractorClothingUniformJumpsuitChaplainPilgrimVest
-  - ContractorClothingUniformJumpsuitQMTurtleneck
-  - ContractorClothingUniformJumpskirtQMTurtleneck
-  - ContractorClothingUniformJumpsuitSeniorPhysician
-  - ContractorClothingUniformJumpskirtSeniorPhysician
   #- ContractorClothingUniformJumpsuitCMO # Temp removed for MOM. Will return if replaced.
   #- ContractorClothingUniformJumpskirtCMO # Temp removed for MOM. Will return if replaced. #
   #- ContractorClothingUniformTurtleneckCMO # Temp removed for MOM. Will return if replaced. #
   #- ContractorClothingUniformTurtleskirtCMO # Temp removed for MOM. Will return if replaced. #
-  - ContractorClothingUniformJumpsuitSeniorResearcher
-  - ContractorClothingUniformJumpskirtSeniorResearcher
-  - ContractorClothingUniformJumpsuitResearchDirector
-  - ContractorClothingUniformJumpskirtResearchDirector
-  - ContractorClothingUniformJumpsuitSeniorEngineer
-  - ContractorClothingUniformJumpskirtSeniorEngineer
-  - ContractorClothingUniformJumpsuitChiefEngineerNT
-  - ContractorClothingUniformJumpsuitChiefEngineer
-  - ContractorClothingUniformJumpskirtChiefEngineer
-  - ContractorClothingUniformJumpsuitChiefEngineerTurtle
-  - ContractorClothingUniformJumpskirtChiefEngineerTurtle
-  - ContractorClothingUniformJumpsuitJester
-  - ContractorClothingUniformJumpsuitJesterAlt
   - ContractorClothingUniformJumpsuitKilt
   - ContractorClothingUniformJumpsuitDameDane
   - ContractorClothingUniformJumpsuitKimono
@@ -150,7 +101,6 @@
   - ContractorClothingKimonoPink
   - ContractorClothingUniformJumpsuitGladiator
   - ContractorClothingUniformJumpskirtPerformer
-  - ContractorClothingUniformJumpskirtJanimaid
   - ContractorClothingUniformJumpsuitSafari
   - ContractorUniformShortsRed
   - ContractorUniformShortsRedWithTop
@@ -160,27 +110,6 @@
   - ContractorClothingUniformJumpsuitTshirtJeans
   - ContractorClothingUniformJumpsuitTshirtJeansGray
   - ContractorClothingUniformJumpsuitTshirtJeansPeach
-  - ContractorClothingUniformJumpsuitCaptain
-  - ContractorClothingUniformJumpskirtCaptain
-  - ContractorClothingUniformJumpsuitCapFormal
-  - ContractorClothingUniformJumpskirtCapFormalDress
-  - ContractorClothingUniformJumpsuitMilitaryCaptain
-  - ContractorClothingUniformJumpsuitMilitaryAtmospherics
-  - ContractorClothingUniformJumpsuitMilitaryEngineering
-  - ContractorClothingUniformJumpsuitMilitaryEngineeringChief
-  - ContractorClothingUniformJumpsuitMilitarySalvageSpecialist
-  - ContractorClothingUniformJumpsuitMilitaryCargo
-  - ContractorClothingUniformJumpsuitMilitaryQM
-  - ContractorClothingUniformJumpsuitMilitaryMedicalDoctor
-  - ContractorClothingUniformJumpsuitMilitaryParamedic
-  - ContractorClothingUniformJumpsuitMilitaryChemistry
-  - ContractorClothingUniformJumpsuitMilitaryVirology
-  - ContractorClothingUniformJumpsuitMilitaryGenetics
- # - ContractorClothingUniformJumpsuitMilitaryCMO # Temp removed for MOM. Will return if replaced.
-  - ContractorClothingUniformJumpsuitMilitaryScientist
-  - ContractorClothingUniformJumpsuitMilitaryResearchDirector
-  - ContractorClothingUniformJumpsuitMilitaryService
-  - ContractorClothingUniformJumpsuitMilitaryHydroponics
   - ContractorClothingUniformJumpsuitMilitaryColorGrey
   - ContractorClothingUniformJumpsuitMilitaryColorBlack
   - ContractorClothingUniformJumpsuitMilitaryColorBlue
@@ -211,11 +140,89 @@
   - ContractorClothingUniformJumpskirtBlueTurtleneckDress
   - ContractorClothingUniformJumpskirtYellowTurtleneckDress
   - ContractorClothingUniformJumpskirtYellowOldDress
+  - ContractorClothingUniformJumpsuitJester
+  - ContractorClothingUniformJumpsuitJesterAlt
   fallbacks:
   - ContractorClothingUniformJumpsuitColorGrey
   - ContractorClothingUniformJumpskirtColorGrey
   subgroups:
   - CoyoteJumpsuit
+
+- type: loadoutGroup
+  id: ContractorJumpsuitJobs
+  name: loadout-group-contractor-jumpsuit
+  loadouts:
+  - ContractorClothingUniformJumpsuitAtmos
+  - ContractorClothingUniformJumpskirtAtmos
+  - ContractorClothingUniformJumpsuitBartender
+  - ContractorClothingUniformJumpskirtBartender
+  - ContractorClothingUniformJumpsuitCargo
+  - ContractorClothingUniformJumpskirtCargo
+  - ContractorClothingUniformJumpsuitSalvageSpecialist
+  - ContractorClothingUniformJumpsuitChef
+  - ContractorClothingUniformJumpskirtChef
+  - ContractorClothingUniformJumpsuitEngineering
+  - ContractorClothingUniformJumpskirtEngineering
+  - ContractorClothingUniformJumpsuitHydroponics
+  - ContractorClothingUniformJumpskirtHydroponics
+  - ContractorClothingUniformJumpsuitMedicalDoctor
+  - ContractorClothingUniformJumpskirtMedicalDoctor
+  - ContractorClothingUniformJumpsuitScientist
+  - ContractorClothingUniformJumpskirtScientist
+  - ContractorClothingUniformJumpsuitEngineeringHazard
+  - ContractorClothingUniformJumpsuitAtmosCasual
+  - ContractorClothingUniformJumpsuitParamedic
+  - ContractorClothingUniformJumpskirtParamedic
+  - ContractorClothingUniformJumpsuitVirology
+  - ContractorClothingUniformJumpskirtVirology
+  - ContractorClothingUniformJumpsuitChemistry
+  - ContractorClothingUniformJumpskirtChemistry
+  - ContractorClothingUniformJumpsuitGenetics
+  - ContractorClothingUniformJumpskirtGenetics
+  - ContractorClothingUniformJumpsuitPsychologist
+  - ContractorClothingUniformJumpskirtPsychologist
+  - ContractorClothingUniformJumpsuitScientistFormal
+  - ContractorClothingUniformJumpsuitRoboticist
+  - ContractorClothingUniformJumpskirtRoboticist
+  - ContractorClothingUniformJumpsuitQMTurtleneck
+  - ContractorClothingUniformJumpskirtQMTurtleneck
+  - ContractorClothingUniformJumpsuitSeniorPhysician
+  - ContractorClothingUniformJumpskirtSeniorPhysician
+  - ContractorClothingUniformJumpsuitSeniorResearcher
+  - ContractorClothingUniformJumpskirtSeniorResearcher
+  - ContractorClothingUniformJumpsuitResearchDirector
+  - ContractorClothingUniformJumpskirtResearchDirector
+  - ContractorClothingUniformJumpsuitSeniorEngineer
+  - ContractorClothingUniformJumpskirtSeniorEngineer
+  - ContractorClothingUniformJumpsuitChiefEngineerNT
+  - ContractorClothingUniformJumpsuitChiefEngineer
+  - ContractorClothingUniformJumpskirtChiefEngineer
+  - ContractorClothingUniformJumpsuitChiefEngineerTurtle
+  - ContractorClothingUniformJumpskirtChiefEngineerTurtle
+  - ContractorClothingUniformJumpsuitJester
+  - ContractorClothingUniformJumpsuitJesterAlt
+  - ContractorClothingUniformJumpskirtJanimaid
+  - ContractorClothingUniformJumpsuitCaptain
+  - ContractorClothingUniformJumpskirtCaptain
+  - ContractorClothingUniformJumpsuitCapFormal
+  - ContractorClothingUniformJumpskirtCapFormalDress
+  - ContractorClothingUniformJumpsuitMilitaryCaptain
+  - ContractorClothingUniformJumpsuitMilitaryAtmospherics
+  - ContractorClothingUniformJumpsuitMilitaryEngineering
+  - ContractorClothingUniformJumpsuitMilitaryEngineeringChief
+  - ContractorClothingUniformJumpsuitMilitarySalvageSpecialist
+  - ContractorClothingUniformJumpsuitMilitaryCargo
+  - ContractorClothingUniformJumpsuitMilitaryQM
+  - ContractorClothingUniformJumpsuitMilitaryMedicalDoctor
+  - ContractorClothingUniformJumpsuitMilitaryParamedic
+  - ContractorClothingUniformJumpsuitMilitaryChemistry
+  - ContractorClothingUniformJumpsuitMilitaryVirology
+  - ContractorClothingUniformJumpsuitMilitaryGenetics
+  # - ContractorClothingUniformJumpsuitMilitaryCMO # Temp removed for MOM. Will return if replaced.
+  - ContractorClothingUniformJumpsuitMilitaryScientist
+  - ContractorClothingUniformJumpsuitMilitaryResearchDirector
+  - ContractorClothingUniformJumpsuitMilitaryService
+  - ContractorClothingUniformJumpsuitMilitaryHydroponics
 
 - type: loadoutGroup
   id: ContractorBackpack
@@ -225,6 +232,43 @@
   - ContractorClothingBackpackDuffel
   - ContractorClothingBackpackSatchel
   - ContractorClothingBackpackMessenger
+  - ContractorNFClothingBackpackDuffelChaplain
+  - ContractorClothingBackpackMessengerChaplain
+  - ContractorNFClothingBackpackDuffelColorBlack
+  - ContractorNFClothingBackpackDuffelColorWhite
+  - ContractorNFClothingBackpackDuffelColorBlue
+  - ContractorNFClothingBackpackDuffelColorGreen
+  - ContractorNFClothingBackpackDuffelColorOrange
+  - ContractorNFClothingBackpackDuffelColorRed
+  - ContractorNFClothingBackpackDuffelColorPurple
+  - ContractorNFClothingBackpackDuffelColorBrownLight
+  - ContractorNFClothingBackpackDuffelColorBrown
+  - ContractorNFClothingBackpackDuffelColorRandom
+  - ContractorClothingBackpackMessengerColorBlack
+  - ContractorClothingBackpackMessengerColorWhite
+  - ContractorClothingBackpackMessengerColorBlue
+  - ContractorClothingBackpackMessengerColorGreen
+  - ContractorClothingBackpackMessengerColorOrange
+  - ContractorClothingBackpackMessengerColorRed
+  - ContractorClothingBackpackMessengerColorPurple
+  - ContractorClothingBackpackMessengerColorBrownLight
+  - ContractorClothingBackpackMessengerColorBrown
+  - ContractorClothingBackpackMessengerColorRandom
+  - ContractorClothingBackpackClown
+  - ContractorClothingBackpackDuffelClown
+  - ContractorClothingBackpackSatchelClown
+  - ContractorClothingBackpackMessengerClown
+  - ContractorClothingBackpackMime
+  - ContractorClothingBackpackDuffelMime
+  - ContractorClothingBackpackSatchelMime
+  - ContractorClothingBackpackMessengerMime
+  fallbacks:
+  - ContractorClothingBackpack
+
+- type: loadoutGroup
+  id: ContractorBackpackJobs
+  name: loadout-group-contractor-backpack
+  loadouts:
   - ContractorClothingBackpackCaptain
   - ContractorClothingBackpackDuffelCaptain
   - ContractorClothingBackpackSatchelCaptain
@@ -271,38 +315,6 @@
   - ContractorClothingBackpackDuffelAtmospherics
   - ContractorClothingBackpackSatchelAtmospherics
   - ContractorClothingBackpackMessengerAtmospherics
-  - ContractorNFClothingBackpackDuffelChaplain
-  - ContractorClothingBackpackMessengerChaplain
-  - ContractorNFClothingBackpackDuffelColorBlack
-  - ContractorNFClothingBackpackDuffelColorWhite
-  - ContractorNFClothingBackpackDuffelColorBlue
-  - ContractorNFClothingBackpackDuffelColorGreen
-  - ContractorNFClothingBackpackDuffelColorOrange
-  - ContractorNFClothingBackpackDuffelColorRed
-  - ContractorNFClothingBackpackDuffelColorPurple
-  - ContractorNFClothingBackpackDuffelColorBrownLight
-  - ContractorNFClothingBackpackDuffelColorBrown
-  - ContractorNFClothingBackpackDuffelColorRandom
-  - ContractorClothingBackpackMessengerColorBlack
-  - ContractorClothingBackpackMessengerColorWhite
-  - ContractorClothingBackpackMessengerColorBlue
-  - ContractorClothingBackpackMessengerColorGreen
-  - ContractorClothingBackpackMessengerColorOrange
-  - ContractorClothingBackpackMessengerColorRed
-  - ContractorClothingBackpackMessengerColorPurple
-  - ContractorClothingBackpackMessengerColorBrownLight
-  - ContractorClothingBackpackMessengerColorBrown
-  - ContractorClothingBackpackMessengerColorRandom
-  - ContractorClothingBackpackClown
-  - ContractorClothingBackpackDuffelClown
-  - ContractorClothingBackpackSatchelClown
-  - ContractorClothingBackpackMessengerClown
-  - ContractorClothingBackpackMime
-  - ContractorClothingBackpackDuffelMime
-  - ContractorClothingBackpackSatchelMime
-  - ContractorClothingBackpackMessengerMime
-  fallbacks:
-  - ContractorClothingBackpack
 
 - type: loadoutGroup
   id: ContractorOuterClothing
@@ -310,13 +322,9 @@
   minLimit: 0
   loadouts:
   - ContractorClothingOuterHardsuitBasic
-  - ContractorClothingOuterHardsuitVoidParamed
   - ContractorClothingOuterHoodieGrey
   - ContractorClothingOuterVestHazard
   - ContractorClothingOuterApron
-  - ContractorClothingOuterApronBar
-  - ContractorClothingOuterApronBotanist
-  - ContractorClothingOuterApronChef
   - ContractorClothingOuterHoodieBlack
   - ContractorClothingOuterCoatJensen
   - ContractorClothingOuterCoatGentle
@@ -324,41 +332,15 @@
   - ContractorClothingOuterHoodieChaplain
   - ContractorClothingOuterNunRobe
   - ContractorClothingOuterCoatLab
-  - ContractorClothingOuterCoatLabGene
-  - ContractorClothingOuterCoatLabChem
   # - ContractorClothingOuterCoatLabRnd
-  - ContractorClothingOuterCoatRobo
-  - ContractorClothingOuterCoatLabViro
-  - ContractorClothingOuterBioScientist
   - ContractorClothingOuterWinterCoat
   - ContractorClothingOuterWinterCoatLong
-  - ContractorClothingOuterWinterAtmos
-  - ContractorClothingOuterWinterHydro
-  - ContractorClothingOuterWinterBar
-  - ContractorClothingOuterWinterChef
-  - ContractorClothingOuterWinterCap
   - ContractorClothingOuterWinterMusician
-  - ContractorClothingOuterWinterCargo
-  - ContractorClothingOuterWinterMiner
-  - ContractorClothingOuterWinterEngi
-  - ContractorClothingOuterWinterMed
-  - ContractorClothingOuterWinterChem
-  - ContractorClothingOuterCoatParamedicWB
-  - ContractorClothingOuterWinterPara
-  - ContractorClothingOuterWinterGen
-  - ContractorClothingOuterWinterSci
-  - ContractorClothingOuterWinterRobo
-  - ContractorClothingOuterWinterViro
   - ContractorClothingOuterWinterClown
   - ContractorClothingOuterWinterMime
-  - ContractorClothingOuterWinterQM
-  - ContractorClothingOuterWinterRD
+  - ContractorClothingOuterExplorerCoat
 #  - ContractorClothingOuterWinterCMO # Temp removed for MOM. Will return if replaced.
-  - ContractorClothingOuterWinterCE
 #  - ContractorClothingOuterCoatLabCmo # Temp removed for MOM. Will return if replaced.
-  - ContractorClothingOuterCoatLabSeniorPhysician
-  - ContractorClothingOuterCoatRD
-  - ContractorClothingOuterCoatLabSeniorResearcher
   - ContractorClothingOuterFlannelRed
   - ContractorClothingOuterFlannelBlue
   - ContractorClothingOuterFlannelGreen
@@ -393,7 +375,62 @@
   - ContractorClothingOuterCoatSpaceAsshole
 
 - type: loadoutGroup
+  id: ContractorOuterClothingJobs
+  name: loadout-group-contractor-outerclothing
+  minLimit: 0
+  loadouts:
+  - ContractorClothingOuterWinterCE
+  - ContractorClothingOuterWinterAtmos
+  - ContractorClothingOuterWinterEngi
+  - ContractorClothingOuterCoatRobo
+  - ContractorClothingOuterBioScientist
+  - ContractorClothingOuterCoatRD
+  - ContractorClothingOuterWinterRD
+  - ContractorClothingOuterWinterSci
+  - ContractorClothingOuterWinterRobo
+  - ContractorClothingOuterCoatLabSeniorResearcher
+  - ContractorClothingOuterWinterMed
+  - ContractorClothingOuterWinterChem
+  - ContractorClothingOuterCoatParamedicWB
+  - ContractorClothingOuterWinterPara
+  - ContractorClothingOuterWinterGen
+  - ContractorClothingOuterWinterViro
+  - ContractorClothingOuterCoatLabSeniorPhysician
+  - ContractorClothingOuterWinterCap
+  - ContractorClothingOuterApronBar
+  - ContractorClothingOuterApronBotanist
+  - ContractorClothingOuterApronChef
+  - ContractorClothingOuterWinterHydro
+  - ContractorClothingOuterWinterBar
+  - ContractorClothingOuterWinterChef
+  - ContractorClothingOuterWinterQM
+  - ContractorClothingOuterWinterCargo
+  - ContractorClothingOuterWinterMiner
+
+- type: loadoutGroup
   id: ContractorBelt
+  name: loadout-group-contractor-belt
+  minLimit: 0
+  loadouts:
+  - ContractorClothingBeltStorageWaistbag
+  - ContractorClothingBeltUtility
+  - ContractorClothingBeltUtilityFilled
+  - ContractorBoxFolderClipboard
+  - ContractorClothingBeltPilot
+  - ContractorClothingBeltPilotFilled
+  - ContractorClothingBeltBandolier
+  - ContractorClothingBeltHolster
+  - ContractorBooksBag
+  - ContractorClothingBeltMartialBlack
+  - ContractorClothingBeltPunkRandomized # Punkish (Randomized visuals)
+  - ContractorClothingBeltPunkRandomizedFilled # Punkish (Randomized visuals)
+  - ContractorClothingBeltSheathFilledHilt
+  - ContractorClothingBeltChampion
+  - ContractorClothingBeltChaplainSash
+  - ContractorClothingBeltChaplainSashFilled
+
+- type: loadoutGroup
+  id: ContractorBeltJobs
   name: loadout-group-contractor-belt
   minLimit: 0
   loadouts:
@@ -401,32 +438,16 @@
   - ContractorClothingBeltPlantFilled
   - ContractorClothingBeltChef
   - ContractorClothingBeltChefFilled
-  - ContractorClothingBeltStorageWaistbag
   - ContractorClothingBeltMedical
   - ContractorClothingBeltMedicalFilled
   - ContractorClothingBeltMedicalEMT
   - ContractorClothingBeltMedicalEMTFilled
-  - ContractorClothingBeltUtility
-  - ContractorClothingBeltUtilityFilled
   - ContractorClothingBeltSalvageWebbing
   - ContractorClothingBeltSalvageWebbingFilledNF
-  - ContractorBoxFolderClipboard
-  - ContractorClothingBeltPilot
-  - ContractorClothingBeltPilotFilled
-  - ContractorClothingBeltBandolier
-  - ContractorClothingBeltHolster
-  - ContractorClothingBeltChaplainSash
-  - ContractorClothingBeltChaplainSashFilled
-  - ContractorBooksBag
   - ContractorChemBag
   - ContractorOreBag
   - ContractorPlantBag
   - ContractorConstructionBag
-  - ContractorClothingBeltMartialBlack
-  - ContractorClothingBeltPunkRandomized # Punkish (Randomized visuals)
-  - ContractorClothingBeltPunkRandomizedFilled # Punkish (Randomized visuals)
-  - ContractorClothingBeltSheathFilledHilt
-  - ContractorClothingBeltChampion
 
 - type: loadoutGroup
   id: ContractorShoes
@@ -435,8 +456,6 @@
   - ContractorClothingShoesColorBlack
   - ContractorClothingShoesClothwrap
   - ContractorClothingShoesTourist
-  - ContractorClothingShoesBootsSalvage
-  - ContractorClothingShoesChef
   - ContractorClothingShoesColorBlue
   - ContractorClothingShoesColorOrange
   - ContractorClothingShoesColorPurple
@@ -447,19 +466,6 @@
   - ContractorClothingShoesColorWhite
   - ContractorClothingShoesBootsMag
   - ContractorClothingShoesBootsWinter
-  - ContractorClothingShoesBootsWinterAtmos
-  - ContractorClothingShoesBootsWinterHydro
-  - ContractorClothingShoesBootsWinterCap
-  - ContractorClothingShoesBootsWinterCargo
-  - ContractorClothingShoesBootsWinterChef
-  - ContractorClothingShoesBootsWinterChem
-  - ContractorClothingShoesBootsWinterEngi
-  - ContractorClothingShoesBootsWinterGenetics
-  - ContractorClothingShoesBootsWinterMiner
-  - ContractorClothingShoesBootsWinterParamedic
-  - ContractorClothingShoesBootsWinterRobo
-  - ContractorClothingShoesBootsWinterSci
-  - ContractorClothingShoesBootsWinterViro
   - ContractorClothingShoesBootsJack
   - ContractorClothingShoesLeather
   - ContractorClothingShoesBootsLaceup
@@ -475,10 +481,7 @@
   - ContractorClothingShoesSnakeskinBoots
   - ContractorClothingShoesHighheelBoots
   - ContractorClothingShoesBootsCowboyFancy
-  - ContractorClothingShoesBootsWinterChiefEngineer
 #  - ContractorClothingShoesBootsWinterCMO # Temp removed for DOC. Will return if replaced.
-  - ContractorClothingShoesBootsWinterQM
-  - ContractorClothingShoesBootsWinterRD
   - ContractorClothingShoesBootsWinterClown
   - ContractorClothingShoesBootsWinterMime
   - ContractorClothingShoesClown
@@ -489,6 +492,29 @@
   - ContractorClothingShoesBling
   fallbacks:
   - ContractorClothingShoesColorBlack
+
+- type: loadoutGroup
+  id: ContractorShoesJobs
+  name: loadout-group-contractor-shoes
+  loadouts:
+  - ContractorClothingShoesBootsSalvage
+  - ContractorClothingShoesChef
+  - ContractorClothingShoesBootsWinterAtmos
+  - ContractorClothingShoesBootsWinterHydro
+  - ContractorClothingShoesBootsWinterCap
+  - ContractorClothingShoesBootsWinterCargo
+  - ContractorClothingShoesBootsWinterChef
+  - ContractorClothingShoesBootsWinterChem
+  - ContractorClothingShoesBootsWinterEngi
+  - ContractorClothingShoesBootsWinterGenetics
+  - ContractorClothingShoesBootsWinterMiner
+  - ContractorClothingShoesBootsWinterParamedic
+  - ContractorClothingShoesBootsWinterRobo
+  - ContractorClothingShoesBootsWinterSci
+  - ContractorClothingShoesBootsWinterViro
+  - ContractorClothingShoesBootsWinterChiefEngineer
+  - ContractorClothingShoesBootsWinterQM
+  - ContractorClothingShoesBootsWinterRD
 
 - type: loadoutGroup
   id: ContractorHead
@@ -512,10 +538,6 @@
   - ContractorClothingHeadBandGrey
   - ContractorClothingHeadHatUshanka
   - ContractorClothingHeadHatHardhatYellow
-  - ContractorClothingHeadHatChef
-  - ContractorClothingHeadHatCargosoft
-  - ContractorClothingHeadBandBotany
-  - ContractorClothingHeadHatHoodBioScientist
   - ContractorClothingHeadRastaHat
   - ContractorClothingHeadHatSombrero
   - ContractorClothingHeadFishCap
@@ -524,23 +546,11 @@
   - ContractorClothingHeadHatBowlerHat
   - ContractorClothingHeadHatGreyFlatcap
   - ContractorClothingHeadHatBrownFlatcap
-  - ContractorClothingHeadHatParamedicsoft
-  - ContractorClothingHeadNurseHat
-  - ContractorClothingHeadHatBeretMedic
-  - ContractorClothingHeadHatSurgcapGreen
-  - ContractorClothingHeadHatSurgcapBlue
-  - ContractorClothingHeadHatSurgcapPurple
   - ContractorClothingHeadHatFedoraGrey
   - ContractorClothingHeadHatFedoraBrown
   - ContractorClothingHeadHatCapcap
-  - ContractorClothingHeadHatCaptain
   - ContractorClothingHeadTinfoil
-  - ContractorClothingHeadHatBeretRND
-  - ContractorClothingHeadHatBeretEngineering
-  - ContractorClothingHeadHatBeretSeniorPhysician
 #  - ContractorClothingHeadHatBeretCmo # Temp removed for DOC. Will return if replaced.
-  - ContractorClothingHeadHatBeretQM
-  - ContractorClothingHeadHatQMsoft
   - ContractorClothingHeadHatCardinal
   - ContractorClothingHeadHatHoodNunHood
   - ContractorClothingHeadSafari
@@ -567,6 +577,28 @@
   - ContractorClothingHeadHatCone
   - ContractorClothingHeadBandGold
   - ContractorClothingHeadHatTophat
+
+- type: loadoutGroup
+  id: ContractorHeadJobs
+  name: loadout-group-contractor-head
+  minLimit: 0
+  loadouts:
+  - ContractorClothingHeadHatChef
+  - ContractorClothingHeadHatCargosoft
+  - ContractorClothingHeadBandBotany
+  - ContractorClothingHeadHatHoodBioScientist
+  - ContractorClothingHeadHatParamedicsoft
+  - ContractorClothingHeadNurseHat
+  - ContractorClothingHeadHatBeretMedic
+  - ContractorClothingHeadHatSurgcapGreen
+  - ContractorClothingHeadHatSurgcapBlue
+  - ContractorClothingHeadHatSurgcapPurple
+  - ContractorClothingHeadHatCaptain
+  - ContractorClothingHeadHatBeretRND
+  - ContractorClothingHeadHatBeretEngineering
+  - ContractorClothingHeadHatBeretSeniorPhysician
+  - ContractorClothingHeadHatBeretQM
+  - ContractorClothingHeadHatQMsoft
 
 - type: loadoutGroup
   id: ContractorEars
@@ -639,7 +671,6 @@
   - ContractorClothingNeckStethoscope
   - ContractorClothingOuterPoncho
   - ContractorClothingOuterPonchoClassic
-  - ContractorClothingNeckCloakMiner
   - ContractorClothingNeckCloakMoth
   - ContractorClothingNeckScarfChaplainStole
   - ContractorClothingNeckStoleChaplain
@@ -679,17 +710,8 @@
   - ContractorClothingNeckIFFCyan
   - ContractorClothingNeckIFFOrange
   - ContractorClothingNeckIFFPurple
-  - ContractorClothingNeckMantleCap
-  - ContractorClothingNeckCloakCap
-  - ContractorClothingNeckCloakCapFormal
-  - ContractorClothingNeckCloakQm
-  - ContractorClothingNeckMantleQM
 #  - ContractorClothingCloakCmo # Temp removed for DOC. Will return if replaced.
 #  - ContractorClothingNeckMantleCMO # Temp removed for DOC. Will return if replaced.
-  - ContractorClothingNeckCloakRd
-  - ContractorClothingNeckMantleRD
-  - ContractorClothingNeckCloakCe
-  - ContractorClothingNeckMantleCE
   - ContractorClothingNeckCloakVoid
   - ContractorClothingNeckBling
   # Flooftier collars start
@@ -702,6 +724,23 @@
   - FloofClothingCollarCmd
   - FloofClothingShockCollar
   # Flooftier collars end
+
+- type: loadoutGroup
+  id: ContractorNeckJobs
+  name: loadout-group-contractor-neck
+  minLimit: 0
+  loadouts:
+  - ContractorClothingNeckCloakMiner
+  - ContractorClothingNeckMantleCap
+  - ContractorClothingNeckCloakCap
+  - ContractorClothingNeckCloakCapFormal
+  - ContractorClothingNeckCloakQm
+  - ContractorClothingNeckMantleQM
+  - ContractorClothingNeckCloakRd
+  - ContractorClothingNeckMantleRD
+  - ContractorClothingNeckCloakCe
+  - ContractorClothingNeckMantleCE
+
 
 - type: loadoutGroup
   id: ContractorPDA

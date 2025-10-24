@@ -1,0 +1,39 @@
+# Shoes
+- type: loadout
+  id: ServiceWorkerGaloshes
+  equipment:
+    shoes: ClothingShoesGaloshes
+
+# Jumpsuit
+- type: loadout
+  id: ServiceWorkerMaidJumpskirt
+  equipment:
+    jumpsuit: ClothingUniformJumpskirtJanimaid
+
+# Gloves
+- type: loadout
+  id: ServiceWorkerMaidGloves
+  equipment:
+    gloves: ClothingHandsGlovesJanitor
+
+# Head
+- type: loadout
+  id: ServiceWorkerMaidEars
+  equipment:
+    head: ClothingHeadHatCatEars
+
+# Belts
+- type: loadout
+  id: ServiceWorkerJanitorBelt
+  equipment:
+    belt: ClothingBeltJanitorFilled
+
+- type: loadout
+  id: ServiceWorkerPlantBelt
+  equipment:
+    belt: ClothingBeltPlantFilled
+
+- type: loadout
+  id: BartenderHeadChefBelt
+  equipment:
+    belt: ClothingBeltChefFilled

@@ -333,7 +333,7 @@
 - type: entity
   parent: ClothingHeadBase # Frontier: removed BaseCommandContraband
   id: ClothingHeadHatHopcap
-  name: head of personnel's cap
+  name: service manager's cap
   description: A grand, stylish head of personnel's cap.
   components:
   - type: Sprite

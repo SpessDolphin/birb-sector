@@ -166,7 +166,7 @@
 - type: entity
   parent: ClothingUniformSkirtBase # Frontier: removed BaseCommandContraband
   id: ClothingUniformJumpskirtHoP
-  name: head of personnel's jumpskirt
+  name: service manager's jumpskirt
   description: Rather bland and inoffensive. Perfect for vanishing off the face of the universe.
   components:
   - type: Sprite

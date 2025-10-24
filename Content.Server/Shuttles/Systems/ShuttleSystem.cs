@@ -98,7 +98,7 @@ public sealed partial class ShuttleSystem : SharedShuttleSystem
     {
         base.Update(frameTime);
         UpdateHyperspace();
-        ShouldEmergencyBrake();
+        //ShouldEmergencyBrake(); # Birb - Disabled due to emergency brakes on shuttles slowing down the mothership.
     }
 
     private void OnGridFixtureChange(EntityUid uid, FixturesComponent manager, GridFixtureChangeEvent args)

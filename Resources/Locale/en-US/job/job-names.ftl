@@ -16,7 +16,7 @@ job-name-chemist = Chemist
 job-name-technical-assistant = Technical Assistant
 job-name-engineer = Station Engineer
 job-name-atmostech = Atmospheric Technician
-job-name-hop = Head of Personnel
+job-name-hop = Service Manager
 job-name-captain = Captain
 job-name-serviceworker = Service Worker
 job-name-centcomoff = CentComm Official
@@ -48,6 +48,7 @@ job-name-ertjanitor = ERT Janitor
 job-name-boxer = Boxer
 job-name-zookeeper = Zookeeper
 job-name-visitor = Visitor
+job-name-entertainer = Entertainer
 
 # unused jobs
 # these are required for the agent ID job icon tooltips

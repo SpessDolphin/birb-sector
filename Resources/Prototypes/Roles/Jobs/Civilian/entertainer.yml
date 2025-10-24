@@ -1,0 +1,26 @@
+- type: job
+  id: Entertainer
+  name: job-name-entertainer
+  description: job-description-entertainer
+  playTimeTracker: JobEntertainer
+  requirements:
+    - !type:OverallPlaytimeRequirement
+      time: 10800
+  startingGear: EntertainerGear
+  icon: "JobIconMusician"
+  supervisors: job-supervisors-hire # Frontier
+  accessGroups: # Frontier
+  - GeneralAccess # Frontier
+  weight: -100
+  special:
+  - !type:GiveItemOnHolidaySpecial
+    holiday: MikuDay
+    prototype: BoxPerformer
+
+- type: startingGear
+  id: EntertainerGear
+  equipment:
+    ears: ClothingHeadsetService
+  #storage:
+    #back:
+    #- Stuff
